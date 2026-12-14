@@ -1,0 +1,7 @@
+{
+  "rev": 1,
+  "bridge": "https://chef.34-175-39-176.sslip.io/bridge",
+  "parse": "https://chef.34-175-39-176.sslip.io/parse",
+  "ask": "http://100.98.51.23:8795/ask",
+  "feed": "http://100.98.51.23:8795/feed"
+}
